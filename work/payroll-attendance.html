@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en" data-ui-lang="en"
+      data-title-en="Monthly payroll &amp; attendance across workforce groups — Phạm Thị Mai Chi"
+      data-title-vi="Chấm công và tính lương hằng tháng cho nhiều nhóm nhân sự — Phạm Thị Mai Chi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Monthly payroll &amp; attendance across workforce groups — Phạm Thị Mai Chi</title>
+  <meta name="description" content="Case study: Monthly payroll &amp; attendance across workforce groups. Attendance came from a fingerprint system, leave/WFH requests in Base and the HRIS, and the rules lived in people's heads. Mistakes appeared every month: paid leave not counted, approved requests missed, edits not flowing to summaries.">
+  <meta name="theme-color" content="#1F3A5F">
+  <link rel="stylesheet" href="../assets/style.css">
+  <script src="../assets/main.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">
+    <span data-lang="en">Skip to content</span><span data-lang="vi">Bỏ qua tới nội dung</span>
+  </a>
+
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="../index.html">Phạm Thị Mai Chi</a>
+      <div class="header-right">
+        <nav class="site-nav" aria-label="Main">
+          <ul>
+            <li><a href="../index.html#work" aria-current="page"><span data-lang="en">Work</span><span data-lang="vi">Dự án</span></a></li>
+            <li><a href="../about.html"><span data-lang="en">About</span><span data-lang="vi">Giới thiệu</span></a></li>
+            <li><a href="../assets/cv/PhamThiMaiChi_CV_EN.pdf" download
+                   data-cv-en="../assets/cv/PhamThiMaiChi_CV_EN.pdf"
+                   data-cv-vi="../assets/cv/PhamThiMaiChi_CV_VI.pdf">CV</a></li>
+          </ul>
+        </nav>
+        <div class="controls">
+          <div class="lang-switch" role="group" aria-label="Language / Ngôn ngữ">
+            <button type="button" data-set-lang="en" aria-pressed="true" lang="en">EN</button>
+            <button type="button" data-set-lang="vi" aria-pressed="false" lang="vi">VI</button>
+          </div>
+          <button type="button" class="icon-btn" data-theme-toggle aria-pressed="false"
+                  aria-label="Dark mode" data-i18n-attr="aria-label" data-en="Dark mode" data-vi="Chế độ tối">
+            <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+            <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <article class="page">
+      <div class="container">
+        <a class="back-link" href="../index.html#work"><span data-lang="en">← All work</span><span data-lang="vi" lang="vi">← Tất cả dự án</span></a>
+        <p class="kicker">CASE 01</p>
+        <h1><span data-lang="en">Monthly payroll &amp; attendance across workforce groups</span><span data-lang="vi" lang="vi">Chấm công và tính lương hằng tháng cho nhiều nhóm nhân sự</span></h1>
+        <ul class="tags" aria-label="Tags"><li>C&amp;B</li><li>Google Sheets</li><li>Apps Script</li></ul>
+
+        <dl class="summary">
+          <div><dt><span data-lang="en">Role</span><span data-lang="vi" lang="vi">Vai trò</span></dt><dd><span data-lang="en">HR Executive, owner of the monthly timekeeping and payroll cycle</span><span data-lang="vi" lang="vi">HR Executive, phụ trách chu kỳ chấm công và tính lương hằng tháng</span></dd></div>
+          <div><dt><span data-lang="en">Timeline</span><span data-lang="vi" lang="vi">Thời gian</span></dt><dd><span data-lang="en">05/2026 – present</span><span data-lang="vi" lang="vi">05/2026 – nay</span></dd></div>
+          <div><dt><span data-lang="en">Tools</span><span data-lang="vi" lang="vi">Công cụ</span></dt><dd><span data-lang="en">Google Sheets, Apps Script, Base, HRIS</span><span data-lang="vi" lang="vi">Google Sheets, Apps Script, Base, HRIS</span></dd></div>
+        </dl>
+
+        <div class="cs-body">
+      <section class="cs-section">
+        <h2><span data-lang="en">Context</span><span data-lang="vi" lang="vi">Bối cảnh</span></h2>
+        <div class="content">
+<p data-lang="en">An EdTech company with 4 business centres, freelancers, teachers/mentors and remote contractors in the Philippines and Thailand. Each group has different working-day rules and pay terms.</p>
+<p data-lang="vi" lang="vi">Một công ty EdTech có 4 trung tâm kinh doanh, cộng tác viên, giáo viên/mentor và nhân sự làm việc từ xa ở Philippines và Thái Lan. Mỗi nhóm có quy tắc ngày công và điều khoản trả lương khác nhau.</p>
+        </div>
+      </section>
+      <section class="cs-section">
+        <h2><span data-lang="en">My role</span><span data-lang="vi" lang="vi">Vai trò của tôi</span></h2>
+        <div class="content">
+<p data-lang="en">Own the monthly timekeeping and payroll cycle (HR Executive, from 05/2026).</p>
+<p data-lang="vi" lang="vi">Phụ trách toàn bộ chu kỳ chấm công và tính lương hằng tháng (HR Executive, từ 05/2026).</p>
+        </div>
+      </section>
+      <section class="cs-section">
+        <h2><span data-lang="en">Problem</span><span data-lang="vi" lang="vi">Vấn đề</span></h2>
+        <div class="content">
+<p data-lang="en">Attendance came from a fingerprint system, leave/WFH requests in Base and the HRIS, and the rules lived in people's heads. Mistakes appeared every month: paid leave not counted, approved requests missed, edits not flowing to summaries.</p>
+<p data-lang="vi" lang="vi">Dữ liệu chấm công đến từ máy vân tay, đơn nghỉ phép/WFH nằm ở Base và HRIS, còn quy tắc thì chỉ nằm trong đầu từng người. Tháng nào cũng có lỗi: phép có lương không được tính, đơn đã duyệt bị sót, chỉnh sửa không chạy sang bảng tổng hợp.</p>
+        </div>
+      </section>
+      <section class="cs-section">
+        <h2><span data-lang="en">What I did</span><span data-lang="vi" lang="vi">Tôi đã làm gì</span></h2>
+        <div class="content">
+<ul class="bullets" data-lang="en">
+  <li>Wrote the attendance rules down as one rule set: standard working days per centre, lateness thresholds, half-day leave, WFH, overtime, holidays, joiners and leavers.</li>
+  <li>Built the monthly workbook so every daily cell feeds the monthly total and every adjustment is logged with its source request.</li>
+  <li>Compiled an SLA scorecard from 4 sources (Base Task, Base Workflow, CRM, Intercom) sent together with each timesheet.</li>
+  <li>Sent personalised timesheets and payslips in bulk with Google Apps Script: test send first, then one file per person, kept in sync with the master file.</li>
+  <li>Built a CEO payroll report by centre answering 5 questions: what we pay, why it changed, is it reasonable, who delivers value for cost, what to adjust next month. Each centre Head approves their team before payout.</li>
+  <li>Wrote a rules document to guide AI assistants on this work; AI never decides a figure, and sensitive fields need HR approval.</li>
+</ul>
+<ul class="bullets" data-lang="vi" lang="vi">
+  <li>Viết toàn bộ quy tắc chấm công thành một bộ quy tắc duy nhất: ngày công chuẩn theo từng trung tâm, ngưỡng đi muộn, nghỉ nửa ngày, WFH, làm thêm giờ, ngày lễ, người mới vào và người nghỉ việc.</li>
+  <li>Dựng file công tháng sao cho mỗi ô ngày đổ vào tổng tháng, và mỗi điều chỉnh đều được ghi lại kèm đề xuất gốc.</li>
+  <li>Tổng hợp bảng điểm SLA từ 4 nguồn (Base Task, Base Workflow, CRM, Intercom), gửi kèm mỗi bảng công.</li>
+  <li>Gửi hàng loạt bảng công và phiếu lương cá nhân bằng Google Apps Script: gửi thử trước, sau đó mỗi người một file, luôn đồng bộ với file gốc.</li>
+  <li>Làm báo cáo lương cho CEO theo từng trung tâm, trả lời 5 câu hỏi: trả bao nhiêu, vì sao thay đổi, có hợp lý không, ai tạo giá trị tương xứng với chi phí, tháng sau cần điều chỉnh gì. Head mỗi trung tâm duyệt team mình trước khi chi lương.</li>
+  <li>Viết tài liệu quy tắc hướng dẫn trợ lý AI làm việc này; AI không bao giờ tự quyết một con số, và các trường nhạy cảm phải được HR duyệt.</li>
+</ul>
+        </div>
+      </section>
+      <section class="cs-section">
+        <h2><span data-lang="en">How it works</span><span data-lang="vi" lang="vi">Cách vận hành</span></h2>
+        <div class="content">
+          <figure class="diagram">
+            <svg class="dg" viewBox="0 0 440 536" role="img" aria-label="Payroll flow: fingerprint export, Base requests and HRIS feed one rule set, then a timesheet with audit log, Head review per centre, payroll, and finally a CEO report and personalised emails." data-i18n-attr="aria-label" data-en="Payroll flow: fingerprint export, Base requests and HRIS feed one rule set, then a timesheet with audit log, Head review per centre, payroll, and finally a CEO report and personalised emails." data-vi="Luồng tính lương: dữ liệu máy vân tay, đề xuất trên Base và HRIS đi qua một bộ quy tắc, thành bảng công kèm nhật ký, Head từng trung tâm duyệt, bảng lương, rồi báo cáo CEO và email cá nhân hoá." xmlns="http://www.w3.org/2000/svg"><defs><marker id="dg1-ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="arrowhead"/></marker></defs><rect x="4" y="4" width="136" height="56" rx="8" class="box"/><g data-lang="en"><text x="72" y="28" text-anchor="middle" class="lbl">Fingerprint</text><text x="72" y="46" text-anchor="middle" class="lbl">export</text></g><g data-lang="vi"><text x="72" y="28" text-anchor="middle" class="lbl">Dữ liệu</text><text x="72" y="46" text-anchor="middle" class="lbl">máy vân tay</text></g><line x1="72" y1="60" x2="72" y2="98" class="arrow" marker-end="url(#dg1-ah)"/><rect x="152" y="4" width="136" height="56" rx="8" class="box"/><g data-lang="en"><text x="220" y="28" text-anchor="middle" class="lbl">Base</text><text x="220" y="46" text-anchor="middle" class="lbl">requests</text></g><g data-lang="vi"><text x="220" y="28" text-anchor="middle" class="lbl">Đề xuất</text><text x="220" y="46" text-anchor="middle" class="lbl">trên Base</text></g><line x1="220" y1="60" x2="220" y2="98" class="arrow" marker-end="url(#dg1-ah)"/><rect x="300" y="4" width="136" height="56" rx="8" class="box"/><g data-lang="en"><text x="368" y="37" text-anchor="middle" class="lbl">HRIS</text></g><g data-lang="vi"><text x="368" y="37" text-anchor="middle" class="lbl">HRIS</text></g><line x1="368" y1="60" x2="368" y2="98" class="arrow" marker-end="url(#dg1-ah)"/><rect x="4" y="100" width="432" height="60" rx="8" class="box-key"/><g data-lang="en"><text x="220" y="126" text-anchor="middle" class="lbl">Rule set</text><text x="220" y="144" text-anchor="middle" class="sub">working days · lateness · leave · WFH · OT · holidays</text></g><g data-lang="vi"><text x="220" y="126" text-anchor="middle" class="lbl">Bộ quy tắc chấm công</text><text x="220" y="144" text-anchor="middle" class="sub">ngày công · đi muộn · nghỉ · WFH · làm thêm · lễ</text></g><line x1="220" y1="160" x2="220" y2="194" class="arrow" marker-end="url(#dg1-ah)"/><rect x="60" y="196" width="320" height="60" rx="8" class="box"/><g data-lang="en"><text x="220" y="222" text-anchor="middle" class="lbl">Timesheet with audit log</text><text x="220" y="240" text-anchor="middle" class="sub">every adjustment linked to its request</text></g><g data-lang="vi"><text x="220" y="222" text-anchor="middle" class="lbl">Bảng công kèm nhật ký</text><text x="220" y="240" text-anchor="middle" class="sub">mỗi điều chỉnh gắn với đề xuất gốc</text></g><line x1="220" y1="256" x2="220" y2="290" class="arrow" marker-end="url(#dg1-ah)"/><rect x="60" y="292" width="320" height="52" rx="8" class="box"/><g data-lang="en"><text x="220" y="323" text-anchor="middle" class="lbl">Head review per centre</text></g><g data-lang="vi"><text x="220" y="323" text-anchor="middle" class="lbl">Head từng trung tâm duyệt</text></g><line x1="220" y1="344" x2="220" y2="378" class="arrow" marker-end="url(#dg1-ah)"/><rect x="60" y="380" width="320" height="52" rx="8" class="box-fill"/><g data-lang="en"><text x="220" y="411" text-anchor="middle" class="lbl on-fill">Payroll</text></g><g data-lang="vi"><text x="220" y="411" text-anchor="middle" class="lbl on-fill">Bảng lương</text></g><line x1="180" y1="432" x2="108" y2="470" class="arrow" marker-end="url(#dg1-ah)"/><line x1="260" y1="432" x2="332" y2="470" class="arrow" marker-end="url(#dg1-ah)"/><rect x="4" y="472" width="208" height="60" rx="8" class="box"/><g data-lang="en"><text x="108" y="498" text-anchor="middle" class="lbl">CEO report</text><text x="108" y="516" text-anchor="middle" class="sub">by centre</text></g><g data-lang="vi"><text x="108" y="498" text-anchor="middle" class="lbl">Báo cáo CEO</text><text x="108" y="516" text-anchor="middle" class="sub">theo từng trung tâm</text></g><rect x="228" y="472" width="208" height="60" rx="8" class="box"/><g data-lang="en"><text x="332" y="498" text-anchor="middle" class="lbl">Personalised emails</text><text x="332" y="516" text-anchor="middle" class="sub">timesheet + payslip</text></g><g data-lang="vi"><text x="332" y="498" text-anchor="middle" class="lbl">Email cá nhân hoá</text><text x="332" y="516" text-anchor="middle" class="sub">bảng công + phiếu lương</text></g></svg>
+            <figcaption><span data-lang="en">Three sources go through one written rule set before anything reaches payroll; each centre Head signs off their team.</span><span data-lang="vi" lang="vi">Ba nguồn dữ liệu đi qua một bộ quy tắc đã viết ra trước khi vào bảng lương; Head từng trung tâm ký duyệt team mình.</span></figcaption>
+          </figure>
+        </div>
+              <div class="span-all figures-block">
+          <p class="figures-label"><span data-lang="en">Example output · synthetic data</span><span data-lang="vi" lang="vi">Ví dụ kết quả · dữ liệu giả</span></p>
+<figure class="data-figure" id="fig-timesheet">
+  <div class="data-figure-head"><span class="data-figure-title"><span data-lang="en">Timesheet · 02/11/2026</span><span data-lang="vi" lang="vi">Bảng công · 02/11/2026</span></span><span class="badge-synth"><span data-lang="en">Synthetic data</span><span data-lang="vi" lang="vi">Dữ liệu giả</span></span></div>
+  <div class="table-scroll" tabindex="0" role="region" aria-label="Table">
+    <table class="data-table">
+      <thead><tr><th scope="col"><span data-lang="en">Code</span><span data-lang="vi" lang="vi">Mã</span></th><th scope="col"><span data-lang="en">Name</span><span data-lang="vi" lang="vi">Họ tên</span></th><th scope="col" class="num"><span data-lang="en">Check‑in</span><span data-lang="vi" lang="vi">Giờ vào</span></th><th scope="col" class="num"><span data-lang="en">Check‑out</span><span data-lang="vi" lang="vi">Giờ ra</span></th><th scope="col" class="num"><span data-lang="en">AM credit</span><span data-lang="vi" lang="vi">Công sáng</span></th><th scope="col" class="num"><span data-lang="en">PM credit</span><span data-lang="vi" lang="vi">Công chiều</span></th><th scope="col" class="num"><span data-lang="en">Day total</span><span data-lang="vi" lang="vi">Tổng công</span></th><th scope="col"><span data-lang="en">Approved request</span><span data-lang="vi" lang="vi">Đề xuất đã duyệt</span></th><th scope="col"><span data-lang="en">Status</span><span data-lang="vi" lang="vi">Trạng thái</span></th><th scope="col"><span data-lang="en">Note</span><span data-lang="vi" lang="vi">Ghi chú</span></th></tr></thead>
+      <tbody>
+        <tr><td><code>NS-001</code></td><td>Nguyễn Văn A</td><td class="num">08:20</td><td class="num">17:40</td><td class="num">0.45</td><td class="num">0.55</td><td class="num"><strong>1.00</strong></td><td>—</td><td><span class="pill pill-ok">OK</span></td><td><span data-lang="en">Normal day</span><span data-lang="vi" lang="vi">Ngày bình thường</span></td></tr>
+        <tr><td><code>NS-002</code></td><td>Trần Thị B</td><td class="num">—</td><td class="num">—</td><td class="num">0.45</td><td class="num">0.55</td><td class="num"><strong>1.00</strong></td><td><code>REQ-0101</code> <span data-lang="en">WFH full day</span><span data-lang="vi" lang="vi">WFH cả ngày</span></td><td><span class="pill pill-ok">OK</span></td><td><span data-lang="en">No fingerprint; approved WFH counted</span><span data-lang="vi" lang="vi">Không có vân tay; tính theo đơn WFH đã duyệt</span></td></tr>
+        <tr><td><code>NS-003</code></td><td>Lê Văn C</td><td class="num">13:15</td><td class="num">17:35</td><td class="num">0.45</td><td class="num">0.55</td><td class="num"><strong>1.00</strong></td><td><code>REQ-0102</code> <span data-lang="en">Paid leave AM</span><span data-lang="vi" lang="vi">Nghỉ phép có lương buổi sáng</span></td><td><span class="pill pill-ok">OK</span></td><td><span data-lang="en">Morning counted as paid leave</span><span data-lang="vi" lang="vi">Buổi sáng tính nghỉ phép có lương</span></td></tr>
+        <tr class="row-flag"><td><code>NS-004</code></td><td>Phạm Thị D</td><td class="num">08:25</td><td class="num">12:00</td><td class="num">0.45</td><td class="num">0.00</td><td class="num"><strong>0.45</strong></td><td>—</td><td><span class="pill pill-review">REVIEW</span></td><td><span data-lang="en">Left at noon with no request: flagged for HR</span><span data-lang="vi" lang="vi">Về trưa không có đơn: gắn cờ cho HR</span></td></tr>
+        <tr><td><code>NS-005</code></td><td>Hoàng Văn E</td><td class="num">08:10</td><td class="num">—</td><td class="num">0.45</td><td class="num">0.55</td><td class="num"><strong>1.00</strong></td><td><code>REQ-0103</code> <span data-lang="en">Check-out correction 17:30</span><span data-lang="vi" lang="vi">Bổ sung giờ ra 17:30</span></td><td><span class="pill pill-ok">OK</span></td><td><span data-lang="en">Missing punch fixed by approved request</span><span data-lang="vi" lang="vi">Thiếu giờ ra đã bổ sung theo đơn đã duyệt</span></td></tr>
+      </tbody>
+    </table>
+  </div>
+  <figcaption><span data-lang="en">A morning counts 0.45 and an afternoon 0.55. Every adjustment points to the approved request behind it; a gap with no request is flagged, not guessed.</span><span data-lang="vi" lang="vi">Buổi sáng tính 0.45 công, buổi chiều 0.55 công. Mỗi điều chỉnh đều trỏ về đề xuất đã duyệt; chỗ trống không có đề xuất thì gắn cờ, không tự đoán.</span></figcaption>
+</figure>
+<figure class="data-figure" id="fig-ceo-report">
+  <div class="data-figure-head"><span class="data-figure-title"><span data-lang="en">CEO payroll report · by centre</span><span data-lang="vi" lang="vi">Báo cáo lương cho CEO · theo trung tâm</span></span><span class="badge-synth"><span data-lang="en">Synthetic data</span><span data-lang="vi" lang="vi">Dữ liệu giả</span></span></div>
+  <div class="table-scroll" tabindex="0" role="region" aria-label="Table">
+    <table class="data-table">
+      <thead><tr><th scope="col"><span data-lang="en">Centre</span><span data-lang="vi" lang="vi">Trung tâm</span></th><th scope="col" class="num"><span data-lang="en">Last month (m VND)</span><span data-lang="vi" lang="vi">Tháng trước (tr đ)</span></th><th scope="col" class="num"><span data-lang="en">This month (m VND)</span><span data-lang="vi" lang="vi">Tháng này (tr đ)</span></th><th scope="col" class="num"><span data-lang="en">Change</span><span data-lang="vi" lang="vi">Thay đổi</span></th><th scope="col"><span data-lang="en">Main reason</span><span data-lang="vi" lang="vi">Lý do chính</span></th><th scope="col" class="num"><span data-lang="en">SLA score</span><span data-lang="vi" lang="vi">Điểm SLA</span></th><th scope="col"><span data-lang="en">Head sign-off</span><span data-lang="vi" lang="vi">Head duyệt</span></th></tr></thead>
+      <tbody>
+        <tr><td><span data-lang="en">Centre A</span><span data-lang="vi" lang="vi">Trung tâm A</span></td><td class="num">100</td><td class="num">110</td><td class="num">+10%</td><td><span data-lang="en">2 new joiners</span><span data-lang="vi" lang="vi">2 nhân sự mới</span></td><td class="num">92</td><td><span data-lang="en">✓ Approved</span><span data-lang="vi" lang="vi">✓ Đã duyệt</span></td></tr>
+        <tr><td><span data-lang="en">Centre B</span><span data-lang="vi" lang="vi">Trung tâm B</span></td><td class="num">80</td><td class="num">80</td><td class="num">0%</td><td><span data-lang="en">No change</span><span data-lang="vi" lang="vi">Không thay đổi</span></td><td class="num">88</td><td><span data-lang="en">✓ Approved</span><span data-lang="vi" lang="vi">✓ Đã duyệt</span></td></tr>
+        <tr><td><span data-lang="en">Centre C</span><span data-lang="vi" lang="vi">Trung tâm C</span></td><td class="num">120</td><td class="num">114</td><td class="num">-5%</td><td><span data-lang="en">1 leaver</span><span data-lang="vi" lang="vi">1 nhân sự nghỉ việc</span></td><td class="num">95</td><td><span data-lang="en">✓ Approved</span><span data-lang="vi" lang="vi">✓ Đã duyệt</span></td></tr>
+        <tr><td><span data-lang="en">Centre D</span><span data-lang="vi" lang="vi">Trung tâm D</span></td><td class="num">60</td><td class="num">66</td><td class="num">+10%</td><td><span data-lang="en">Exam-season overtime</span><span data-lang="vi" lang="vi">Làm thêm giờ mùa thi</span></td><td class="num">85</td><td><span data-lang="en">✓ Approved</span><span data-lang="vi" lang="vi">✓ Đã duyệt</span></td></tr>
+        <tr class="row-total"><td><span data-lang="en">Total</span><span data-lang="vi" lang="vi">Tổng</span></td><td class="num">360</td><td class="num">370</td><td class="num">+2.8%</td><td></td><td class="num"></td><td></td></tr>
+      </tbody>
+    </table>
+  </div>
+  <ol class="qa-list">
+    <li><strong><span data-lang="en">What do we pay?</span><span data-lang="vi" lang="vi">Trả bao nhiêu?</span></strong> <span data-lang="en">370 m VND this month, +2.8% on last month.</span><span data-lang="vi" lang="vi">370 triệu đồng tháng này, tăng 2,8% so với tháng trước.</span></li>
+    <li><strong><span data-lang="en">Why did it change?</span><span data-lang="vi" lang="vi">Vì sao thay đổi?</span></strong> <span data-lang="en">Two joiners in Centre A and exam-season overtime in Centre D; one leaver in Centre C.</span><span data-lang="vi" lang="vi">Hai nhân sự mới ở Trung tâm A và làm thêm giờ mùa thi ở Trung tâm D; một nhân sự nghỉ ở Trung tâm C.</span></li>
+    <li><strong><span data-lang="en">Is it reasonable?</span><span data-lang="vi" lang="vi">Có hợp lý không?</span></strong> <span data-lang="en">Yes: the overtime in D matches approved requests; the joiners in A follow the hiring plan.</span><span data-lang="vi" lang="vi">Có: giờ làm thêm ở D khớp với đề xuất đã duyệt; nhân sự mới ở A theo đúng kế hoạch tuyển.</span></li>
+    <li><strong><span data-lang="en">Who delivers value for cost?</span><span data-lang="vi" lang="vi">Ai tạo giá trị tương xứng chi phí?</span></strong> <span data-lang="en">Centre C: lower cost and the highest SLA score.</span><span data-lang="vi" lang="vi">Trung tâm C: chi phí giảm và điểm SLA cao nhất.</span></li>
+    <li><strong><span data-lang="en">What to adjust next month?</span><span data-lang="vi" lang="vi">Tháng sau điều chỉnh gì?</span></strong> <span data-lang="en">Set an overtime cap for D after exam season; review B's SLA score with the Head.</span><span data-lang="vi" lang="vi">Đặt trần giờ làm thêm cho D sau mùa thi; cùng Head xem lại điểm SLA của B.</span></li>
+  </ol>
+  <figcaption><span data-lang="en">Rounded synthetic figures. The report answers the same five questions every month before payout.</span><span data-lang="vi" lang="vi">Số giả, đã làm tròn. Tháng nào báo cáo cũng trả lời đúng năm câu hỏi này trước khi chi lương.</span></figcaption>
+</figure>
+        </div>
+      </section>
+      <section class="cs-section">
+        <h2><span data-lang="en">Result</span><span data-lang="vi" lang="vi">Kết quả</span></h2>
+        <div class="content">
+<p data-lang="en">One checked source for every timesheet and payslip; each Head signs off their team; employees can comment on their own sheet before the deadline.</p>
+<p data-lang="vi" lang="vi">Một nguồn đã kiểm tra duy nhất cho mọi bảng công và phiếu lương; Head từng trung tâm ký duyệt team mình; nhân viên có thể góp ý trên bảng của chính mình trước hạn chót.</p>
+        </div>
+      </section>
+      <section class="cs-section learned">
+        <h2><span data-lang="en">What I learned</span><span data-lang="vi" lang="vi">Bài học</span></h2>
+        <div class="content">
+<p data-lang="en">Payroll errors are usually rule errors, not maths errors. Writing the rule down once fixes it for every month after.</p>
+<p data-lang="vi" lang="vi">Lỗi tính lương thường là lỗi quy tắc, không phải lỗi tính toán. Viết quy tắc ra một lần là sửa được cho mọi tháng sau.</p>
+        </div>
+      </section>
+      <section class="cs-section">
+        <h2><span data-lang="en">Tools</span><span data-lang="vi" lang="vi">Công cụ</span></h2>
+        <div class="content">
+<p data-lang="en">Google Sheets, Google Apps Script, Base Request, HRIS, fingerprint attendance export, CRM &amp; Intercom exports (SLA), Claude &amp; Grok (rule-based checks).</p>
+<p data-lang="vi" lang="vi">Google Sheets, Google Apps Script, Base Request, HRIS, dữ liệu xuất từ máy chấm công vân tay, dữ liệu xuất từ CRM &amp; Intercom (SLA), Claude &amp; Grok (kiểm tra theo quy tắc).</p>
+        </div>
+      </section>
+        </div>
+
+        <nav class="case-nav" aria-label="Case studies">
+          
+          <a class="next" href="contract-autopilot.html"><span class="k"><span data-lang="en">Next →</span><span data-lang="vi" lang="vi">Tiếp →</span></span><span class="t"><span data-lang="en">Contract Autopilot: HR contract quality check</span><span data-lang="vi" lang="vi">Contract Autopilot: kiểm tra chất lượng hợp đồng nhân sự</span></span></a>
+        </nav>
+      </div>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <ul class="footer-links">
+        <li><a href="mailto:pmchi1408@gmail.com">pmchi1408@gmail.com</a></li>
+        <li><a href="https://www.linkedin.com/in/maichihr" rel="noopener">linkedin.com/in/maichihr</a></li>
+      </ul>
+      <p class="footer-note" data-lang="en">All figures and screenshots use synthetic data; no company data is shown.</p>
+      <p class="footer-note" data-lang="vi" lang="vi">Mọi số liệu và ảnh chụp đều dùng dữ liệu giả; không hiển thị dữ liệu nào của công ty.</p>
+    </div>
+  </footer>
+</body>
+</html>

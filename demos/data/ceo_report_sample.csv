@@ -1,0 +1,6 @@
+centre,last_month_mvnd,this_month_mvnd,change_pct,reason_en,reason_vi,sla_score,head_approved
+Centre A,100,110,+10%,2 new joiners,2 nhân sự mới,92,Yes
+Centre B,80,80,0%,No change,Không thay đổi,88,Yes
+Centre C,120,114,-5%,1 leaver,1 nhân sự nghỉ việc,95,Yes
+Centre D,60,66,+10%,Exam-season overtime,Làm thêm giờ mùa thi,85,Yes
+Total,360,370,+2.8%,,,,

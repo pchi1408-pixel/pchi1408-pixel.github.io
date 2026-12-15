@@ -1,0 +1,6 @@
+employee_code,full_name,position,start_date,probation_months,probation_income_rate,id_document,expected_status,expected_reason
+NS-101,Nguyễn Văn A,HR Assistant,01/12/2026,2,85%,ID-SAMPLE-101,READY,All fields valid
+NS-102,Trần Thị B,Sales Executive,01/12/2026,2,95%,ID-SAMPLE-102,BLOCKED,probation_income_rate 95% is not 85/90/100%
+NS-103,Lê Văn C,Teacher,08/12/2026,2,90%,,BLOCKED,id_document is missing
+NS-104,Nguyen Van D,Mentor Coordinator,08/12/2026,2,100%,ID-SAMPLE-104,REVIEW,full_name has no diacritics: AI suggests a spelling for the user to confirm
+NS-105,Phạm Thị E,Accountant,15/12/2026,2,85%,ID-SAMPLE-105,READY,All fields valid

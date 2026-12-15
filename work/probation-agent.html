@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en" data-ui-lang="en"
+      data-title-en="Probation-tracking agent (AI Builder Camp, 12/2026) — Phạm Thị Mai Chi"
+      data-title-vi="Agent theo dõi thử việc (AI Builder Camp, 12/2026) — Phạm Thị Mai Chi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Probation-tracking agent (AI Builder Camp, 12/2026) — Phạm Thị Mai Chi</title>
+  <meta name="description" content="Case study: Probation-tracking agent (AI Builder Camp, 12/2026). Late probation decisions are a labour-law risk and can cost good people. Tracking meant opening sheets and boards every morning and chasing 4 parties.">
+  <meta name="theme-color" content="#1F3A5F">
+  <link rel="stylesheet" href="../assets/style.css">
+  <script src="../assets/main.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">
+    <span data-lang="en">Skip to content</span><span data-lang="vi">Bỏ qua tới nội dung</span>
+  </a>
+
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="../index.html">Phạm Thị Mai Chi</a>
+      <div class="header-right">
+        <nav class="site-nav" aria-label="Main">
+          <ul>
+            <li><a href="../index.html#work" aria-current="page"><span data-lang="en">Work</span><span data-lang="vi">Dự án</span></a></li>
+            <li><a href="../about.html"><span data-lang="en">About</span><span data-lang="vi">Giới thiệu</span></a></li>
+            <li><a href="../assets/cv/PhamThiMaiChi_CV_EN.pdf" download
+                   data-cv-en="../assets/cv/PhamThiMaiChi_CV_EN.pdf"
+                   data-cv-vi="../assets/cv/PhamThiMaiChi_CV_VI.pdf">CV</a></li>
+          </ul>
+        </nav>
+        <div class="controls">
+          <div class="lang-switch" role="group" aria-label="Language / Ngôn ngữ">
+            <button type="button" data-set-lang="en" aria-pressed="true" lang="en">EN</button>
+            <button type="button" data-set-lang="vi" aria-pressed="false" lang="vi">VI</button>
+          </div>
+          <button type="button" class="icon-btn" data-theme-toggle aria-pressed="false"
+                  aria-label="Dark mode" data-i18n-attr="aria-label" data-en="Dark mode" data-vi="Chế độ tối">
+            <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+            <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <article class="page">
+      <div class="container">
+        <a class="back-link" href="../index.html#work"><span data-lang="en">← All work</span><span data-lang="vi" lang="vi">← Tất cả dự án</span></a>
+        <p class="kicker">CASE 03</p>
+        <h1><span data-lang="en">Probation-tracking agent (AI Builder Camp, 12/2026)</span><span data-lang="vi" lang="vi">Agent theo dõi thử việc (AI Builder Camp, 12/2026)</span></h1>
+        <ul class="tags" aria-label="Tags"><li>AI agent</li><li>Base Workflow</li><li>Data privacy</li></ul>
+
+        <dl class="summary">
+          <div><dt><span data-lang="en">Role</span><span data-lang="vi" lang="vi">Vai trò</span></dt><dd><span data-lang="en">Chose the problem, planned, built and demoed the agent</span><span data-lang="vi" lang="vi">Chọn bài toán, lên kế hoạch, xây dựng và demo agent</span></dd></div>
+          <div><dt><span data-lang="en">Timeline</span><span data-lang="vi" lang="vi">Thời gian</span></dt><dd><span data-lang="en">12/2026 · 3 days</span><span data-lang="vi" lang="vi">12/2026 · 3 ngày</span></dd></div>
+          <div><dt><span data-lang="en">Tools</span><span data-lang="vi" lang="vi">Công cụ</span></dt><dd><span data-lang="en">Python, pytest, Claude, Base Workflow, Google Sheets</span><span data-lang="vi" lang="vi">Python, pytest, Claude, Base Workflow, Google Sheets</span></dd></div>
+        </dl>
+
+        <div class="cs-body">
+      <section class="cs-section">
+        <h2><span data-lang="en">Context</span><span data-lang="vi" lang="vi">Bối cảnh</span></h2>
+        <div class="content">
+<p data-lang="en">Selected for the company's internal AI Builder Camp. Each new hire's probation (about 2 months) needs a self-review form, a manager review and CEO approval. Decisions often ran late.</p>
+<p data-lang="vi" lang="vi">Được chọn tham gia AI Builder Camp nội bộ của công ty. Thời gian thử việc của mỗi nhân sự mới (khoảng 2 tháng) cần một phiếu tự đánh giá, đánh giá của quản lý và phê duyệt của CEO. Quyết định thường bị chậm.</p>
+        </div>
+      </section>
+      <section class="cs-section">
+        <h2><span data-lang="en">My role</span><span data-lang="vi" lang="vi">Vai trò của tôi</span></h2>
+        <div class="content">
+<p data-lang="en">Chose the problem, wrote the plan, built and demoed the agent in 3 days.</p>
+<p data-lang="vi" lang="vi">Tự chọn bài toán, viết kế hoạch, xây dựng và demo agent trong 3 ngày.</p>
+        </div>
+      </section>
+      <section class="cs-section">
+        <h2><span data-lang="en">Problem</span><span data-lang="vi" lang="vi">Vấn đề</span></h2>
+        <div class="content">
+<p data-lang="en">Late probation decisions are a labour-law risk and can cost good people. Tracking meant opening sheets and boards every morning and chasing 4 parties.</p>
+<p data-lang="vi" lang="vi">Quyết định thử việc chậm trễ là rủi ro về luật lao động và có thể làm mất người giỏi. Theo dõi nghĩa là sáng nào cũng mở sheet, mở board và nhắc 4 bên.</p>
+        </div>
+      </section>
+      <section class="cs-section">
+        <h2><span data-lang="en">What I did</span><span data-lang="vi" lang="vi">Tôi đã làm gì</span></h2>
+        <div class="content">
+<ul class="bullets" data-lang="en">
+  <li>Modelled the process as 9 states (data error, left, completed, waiting to send form, waiting for employee, waiting for manager, waiting for CEO, waiting to sign contract, not yet due) plus flags for overdue, source mismatch and missing documents.</li>
+  <li>Kept the rules in a CSV table HR can edit (milestone → action → deadline → owner), not in code.</li>
+  <li>Each morning the agent reads Base Workflow cards and the tracking sheet, raises alerts for cases within 2 days of the deadline or overdue, and proposes the next action per person.</li>
+  <li>HR approves each action; every message is previewed before sending. Non-pass results are only reported to HR, never messaged to the employee.</li>
+  <li>Privacy by design: reads only 13 allow-listed columns, drops ID/salary/contact fields on read, uses employee codes in all messages, and never guesses when two sources disagree.</li>
+</ul>
+<ul class="bullets" data-lang="vi" lang="vi">
+  <li>Mô hình hoá quy trình thành 9 trạng thái (lỗi dữ liệu, đã nghỉ việc, hoàn tất, chờ gửi phiếu, chờ nhân viên, chờ quản lý, chờ CEO, chờ ký hợp đồng, chưa đến hạn) cùng các cờ quá hạn, lệch nguồn và thiếu giấy tờ.</li>
+  <li>Giữ quy tắc trong một bảng CSV mà HR tự sửa được (mốc → việc cần làm → hạn → người phụ trách), không nằm trong code.</li>
+  <li>Mỗi sáng agent đọc thẻ Base Workflow và sheet theo dõi, cảnh báo các trường hợp còn 2 ngày tới hạn hoặc đã quá hạn, và đề xuất việc tiếp theo cho từng người.</li>
+  <li>HR duyệt từng việc; mọi tin nhắn đều được xem trước khi gửi. Kết quả không đạt chỉ báo cho HR, không bao giờ nhắn cho nhân viên.</li>
+  <li>Bảo vệ dữ liệu ngay từ thiết kế: chỉ đọc 13 cột trong danh sách cho phép, bỏ các trường giấy tờ tùy thân/lương/liên hệ ngay khi đọc, dùng mã nhân viên trong mọi tin nhắn, và không bao giờ đoán khi hai nguồn lệch nhau.</li>
+</ul>
+        </div>
+      </section>
+      <section class="cs-section">
+        <h2><span data-lang="en">How it works</span><span data-lang="vi" lang="vi">Cách vận hành</span></h2>
+        <div class="content">
+          <figure class="diagram">
+            <svg class="dg" viewBox="0 0 440 482" role="img" aria-label="Probation states: Not due, Send form, Employee submits, Manager review, CEO approval, Sign contract, Completed. Side states: Data error and Left. Flags: overdue, source mismatch, missing documents." data-i18n-attr="aria-label" data-en="Probation states: Not due, Send form, Employee submits, Manager review, CEO approval, Sign contract, Completed. Side states: Data error and Left. Flags: overdue, source mismatch, missing documents." data-vi="Các trạng thái thử việc: Chưa đến hạn, Gửi phiếu đánh giá, Nhân viên nộp phiếu, Quản lý đánh giá, CEO phê duyệt, Ký hợp đồng, Hoàn tất. Trạng thái phụ: Lỗi dữ liệu, Đã nghỉ việc. Cờ: quá hạn, lệch nguồn, thiếu giấy tờ." xmlns="http://www.w3.org/2000/svg"><defs><marker id="dg3-ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="arrowhead"/></marker></defs><rect x="4" y="4" width="230" height="46" rx="8" class="box"/><g data-lang="en"><text x="119" y="32" text-anchor="middle" class="lbl">Not due</text></g><g data-lang="vi"><text x="119" y="32" text-anchor="middle" class="lbl">Chưa đến hạn</text></g><line x1="119" y1="50" x2="119" y2="74" class="arrow" marker-end="url(#dg3-ah)"/><rect x="4" y="76" width="230" height="46" rx="8" class="box"/><g data-lang="en"><text x="119" y="104" text-anchor="middle" class="lbl">Send form</text></g><g data-lang="vi"><text x="119" y="104" text-anchor="middle" class="lbl">Gửi phiếu đánh giá</text></g><line x1="119" y1="122" x2="119" y2="146" class="arrow" marker-end="url(#dg3-ah)"/><rect x="4" y="148" width="230" height="46" rx="8" class="box"/><g data-lang="en"><text x="119" y="176" text-anchor="middle" class="lbl">Employee submits</text></g><g data-lang="vi"><text x="119" y="176" text-anchor="middle" class="lbl">Nhân viên nộp phiếu</text></g><line x1="119" y1="194" x2="119" y2="218" class="arrow" marker-end="url(#dg3-ah)"/><rect x="4" y="220" width="230" height="46" rx="8" class="box"/><g data-lang="en"><text x="119" y="248" text-anchor="middle" class="lbl">Manager review</text></g><g data-lang="vi"><text x="119" y="248" text-anchor="middle" class="lbl">Quản lý đánh giá</text></g><line x1="119" y1="266" x2="119" y2="290" class="arrow" marker-end="url(#dg3-ah)"/><rect x="4" y="292" width="230" height="46" rx="8" class="box"/><g data-lang="en"><text x="119" y="320" text-anchor="middle" class="lbl">CEO approval</text></g><g data-lang="vi"><text x="119" y="320" text-anchor="middle" class="lbl">CEO phê duyệt</text></g><line x1="119" y1="338" x2="119" y2="362" class="arrow" marker-end="url(#dg3-ah)"/><rect x="4" y="364" width="230" height="46" rx="8" class="box"/><g data-lang="en"><text x="119" y="392" text-anchor="middle" class="lbl">Sign contract</text></g><g data-lang="vi"><text x="119" y="392" text-anchor="middle" class="lbl">Ký hợp đồng</text></g><line x1="119" y1="410" x2="119" y2="434" class="arrow" marker-end="url(#dg3-ah)"/><rect x="4" y="436" width="230" height="46" rx="8" class="box-fill"/><g data-lang="en"><text x="119" y="464" text-anchor="middle" class="lbl on-fill">Completed</text></g><g data-lang="vi"><text x="119" y="464" text-anchor="middle" class="lbl on-fill">Hoàn tất</text></g><g data-lang="en"><text x="254" y="20" class="sub">Side states</text></g><g data-lang="vi"><text x="254" y="20" class="sub">Trạng thái phụ</text></g><rect x="254" y="30" width="182" height="46" rx="8" class="box-dash"/><g data-lang="en"><text x="345" y="58" text-anchor="middle" class="lbl">Data error</text></g><g data-lang="vi"><text x="345" y="58" text-anchor="middle" class="lbl">Lỗi dữ liệu</text></g><rect x="254" y="90" width="182" height="46" rx="8" class="box-dash"/><g data-lang="en"><text x="345" y="118" text-anchor="middle" class="lbl">Left</text></g><g data-lang="vi"><text x="345" y="118" text-anchor="middle" class="lbl">Đã nghỉ việc</text></g><g data-lang="en"><text x="254" y="180" class="sub">Flags on any case</text></g><g data-lang="vi"><text x="254" y="180" class="sub">Cờ trên mọi hồ sơ</text></g><rect x="254" y="190" width="182" height="92" rx="8" class="box-key"/><g data-lang="en"><text x="345" y="223" text-anchor="middle" class="sub">overdue</text><text x="345" y="241" text-anchor="middle" class="sub">source mismatch</text><text x="345" y="259" text-anchor="middle" class="sub">missing documents</text></g><g data-lang="vi"><text x="345" y="223" text-anchor="middle" class="sub">quá hạn</text><text x="345" y="241" text-anchor="middle" class="sub">lệch nguồn</text><text x="345" y="259" text-anchor="middle" class="sub">thiếu giấy tờ</text></g></svg>
+            <figcaption><span data-lang="en">The main path a probation case follows, with the two side states and the flags the agent raises.</span><span data-lang="vi" lang="vi">Đường đi chính của một ca thử việc, kèm hai trạng thái phụ và các cờ mà agent gắn.</span></figcaption>
+          </figure>
+        </div>
+              <div class="span-all figures-block">
+          <p class="figures-label"><span data-lang="en">Example output · synthetic data</span><span data-lang="vi" lang="vi">Ví dụ kết quả · dữ liệu giả</span></p>
+<figure class="data-figure" id="fig-morning-report">
+  <div class="data-figure-head"><span class="data-figure-title"><span data-lang="en">Agent output (Markdown, rendered)</span><span data-lang="vi" lang="vi">Kết quả của agent (Markdown đã hiển thị)</span></span><span class="badge-synth"><span data-lang="en">Synthetic data</span><span data-lang="vi" lang="vi">Dữ liệu giả</span></span></div>
+  <div class="md-report">
+    <h3><span data-lang="en">Probation · morning report · 15/12/2026</span><span data-lang="vi" lang="vi">Thử việc · báo cáo buổi sáng · 15/12/2026</span></h3>
+    <p class="md-meta"><span data-lang="en">8 cases read from Base Workflow and the tracking sheet. Every action below waits for HR approval; messages are previewed before sending.</span><span data-lang="vi" lang="vi">Đọc 8 hồ sơ từ Base Workflow và sheet theo dõi. Mọi việc bên dưới chờ HR duyệt; tin nhắn đều được xem trước khi gửi.</span></p>
+    <h4><span data-lang="en">Overdue</span><span data-lang="vi" lang="vi">Quá hạn</span> (1)</h4>
+    <ul>
+      <li><code>NS-D02</code> · <span data-lang="en">Waiting for CEO</span><span data-lang="vi" lang="vi">Chờ CEO</span> · <span data-lang="en">deadline 14/12/2026</span><span data-lang="vi" lang="vi">hạn 14/12/2026</span> · <span class="md-flag">⚑ <span data-lang="en">Overdue</span><span data-lang="vi" lang="vi">Quá hạn</span></span><br><span class="md-action">→ <span data-lang="en">Remind CEO; HR approves first</span><span data-lang="vi" lang="vi">Nhắc CEO; HR duyệt trước</span></span></li>
+    </ul>
+    <h4><span data-lang="en">Due within 2 days</span><span data-lang="vi" lang="vi">Đến hạn trong 2 ngày</span> (2)</h4>
+    <ul>
+      <li><code>NS-D01</code> · <span data-lang="en">Waiting for manager</span><span data-lang="vi" lang="vi">Chờ quản lý</span> · <span data-lang="en">deadline 16/12/2026</span><span data-lang="vi" lang="vi">hạn 16/12/2026</span><br><span class="md-action">→ <span data-lang="en">Remind manager (message preview)</span><span data-lang="vi" lang="vi">Nhắc quản lý (xem trước tin nhắn)</span></span></li>
+      <li><code>NS-D03</code> · <span data-lang="en">Waiting to send form</span><span data-lang="vi" lang="vi">Chờ gửi phiếu</span> · <span data-lang="en">deadline 17/12/2026</span><span data-lang="vi" lang="vi">hạn 17/12/2026</span><br><span class="md-action">→ <span data-lang="en">Send self-review form</span><span data-lang="vi" lang="vi">Gửi phiếu tự đánh giá</span></span></li>
+    </ul>
+    <h4><span data-lang="en">Data issues: HR to check</span><span data-lang="vi" lang="vi">Lỗi dữ liệu: HR kiểm tra</span> (3)</h4>
+    <ul>
+      <li><code>NS-D04</code> · <span data-lang="en">Waiting for employee</span><span data-lang="vi" lang="vi">Chờ nhân viên</span> · <span data-lang="en">deadline 20/12/2026</span><span data-lang="vi" lang="vi">hạn 20/12/2026</span> · <span class="md-flag">⚑ <span data-lang="en">Missing documents</span><span data-lang="vi" lang="vi">Thiếu giấy tờ</span></span><br><span class="md-action">→ <span data-lang="en">HR to collect documents</span><span data-lang="vi" lang="vi">HR thu thập giấy tờ</span></span></li>
+      <li><code>NS-D05</code> · <span data-lang="en">Data error</span><span data-lang="vi" lang="vi">Lỗi dữ liệu</span> · <span class="md-flag">⚑ <span data-lang="en">Source mismatch</span><span data-lang="vi" lang="vi">Lệch nguồn</span></span><br><span class="md-action">→ <span data-lang="en">Start date differs between sheet and card: HR checks; no message sent</span><span data-lang="vi" lang="vi">Ngày bắt đầu lệch giữa sheet và thẻ: HR kiểm tra; không gửi tin</span></span></li>
+      <li><code>NS-D06</code> · <span data-lang="en">Data error</span><span data-lang="vi" lang="vi">Lỗi dữ liệu</span> · <span class="md-flag">⚑ <span data-lang="en">Missing from sheet</span><span data-lang="vi" lang="vi">Thiếu trên sheet</span></span><br><span class="md-action">→ <span data-lang="en">Card exists on the board but not in the sheet: HR adds the row</span><span data-lang="vi" lang="vi">Thẻ có trên board nhưng thiếu trên sheet: HR bổ sung dòng</span></span></li>
+    </ul>
+    <h4><span data-lang="en">Completed</span><span data-lang="vi" lang="vi">Hoàn tất</span> (1)</h4>
+    <ul>
+      <li><code>NS-D07</code> · <span data-lang="en">Completed</span><span data-lang="vi" lang="vi">Hoàn tất</span><br><span class="md-action">→ <span data-lang="en">Result reported to HR only; no message to the employee</span><span data-lang="vi" lang="vi">Kết quả chỉ báo cho HR; không nhắn cho nhân viên</span></span></li>
+    </ul>
+    <h4><span data-lang="en">On track: no action</span><span data-lang="vi" lang="vi">Đúng tiến độ: không cần làm gì</span> (1)</h4>
+    <ul>
+      <li><code>NS-D08</code> · <span data-lang="en">Not due</span><span data-lang="vi" lang="vi">Chưa đến hạn</span> · <span data-lang="en">deadline 02/2027</span><span data-lang="vi" lang="vi">hạn 02/2027</span><br><span class="md-action">→ <span data-lang="en">No action</span><span data-lang="vi" lang="vi">Không cần làm gì</span></span></li>
+    </ul>
+  </div>
+  <figcaption><span data-lang="en">Codes only, no names. Cases where two sources disagree go to HR; the agent does not guess or message anyone.</span><span data-lang="vi" lang="vi">Chỉ dùng mã, không có tên. Hồ sơ có hai nguồn lệch nhau được chuyển cho HR; agent không đoán và không nhắn cho ai.</span></figcaption>
+</figure>
+        </div>
+      </section>
+      <section class="cs-section">
+        <h2><span data-lang="en">Result</span><span data-lang="vi" lang="vi">Kết quả</span></h2>
+        <div class="content">
+<p data-lang="en">20 synthetic profiles with expected answers and 96 passing tests; live demo on a test board where the agent caught 2 source mismatches and 1 card missing from the sheet, and never re-sent a message twice.</p>
+<p data-lang="vi" lang="vi">20 hồ sơ giả có đáp án và 96 kiểm thử đạt; demo trực tiếp trên board thử nghiệm, agent bắt được 2 chỗ lệch nguồn và 1 thẻ thiếu trên sheet, và không gửi trùng tin nhắn lần nào.</p>
+        </div>
+      </section>
+      <section class="cs-section learned">
+        <h2><span data-lang="en">What I learned</span><span data-lang="vi" lang="vi">Bài học</span></h2>
+        <div class="content">
+<p data-lang="en">For a daily, rule-based job a plain workflow beats a “smart” agent; AI belongs only where judgment is needed.</p>
+<p data-lang="vi" lang="vi">Với việc hằng ngày, chạy theo quy tắc, một workflow đơn giản tốt hơn một agent “thông minh”; AI chỉ nên dùng ở chỗ cần phán đoán.</p>
+        </div>
+      </section>
+      <section class="cs-section">
+        <h2><span data-lang="en">Tools</span><span data-lang="vi" lang="vi">Công cụ</span></h2>
+        <div class="content">
+<p data-lang="en">Python, pytest, Claude (skill + Base MCP), Base Workflow, Google Sheets &amp; Forms, CSV rule table.</p>
+<p data-lang="vi" lang="vi">Python, pytest, Claude (skill + Base MCP), Base Workflow, Google Sheets &amp; Forms, bảng quy tắc CSV.</p>
+        </div>
+      </section>
+        </div>
+
+        <nav class="case-nav" aria-label="Case studies">
+          <a class="prev" href="contract-autopilot.html"><span class="k"><span data-lang="en">← Previous</span><span data-lang="vi" lang="vi">← Trước</span></span><span class="t"><span data-lang="en">Contract Autopilot: HR contract quality check</span><span data-lang="vi" lang="vi">Contract Autopilot: kiểm tra chất lượng hợp đồng nhân sự</span></span></a>
+          <a class="next" href="base-migration.html"><span class="k"><span data-lang="en">Next →</span><span data-lang="vi" lang="vi">Tiếp →</span></span><span class="t"><span data-lang="en">Moving the company from Base 1.0 to Base 2.0</span><span data-lang="vi" lang="vi">Chuyển cả công ty từ Base 1.0 sang Base 2.0</span></span></a>
+        </nav>
+      </div>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <ul class="footer-links">
+        <li><a href="mailto:pmchi1408@gmail.com">pmchi1408@gmail.com</a></li>
+        <li><a href="https://www.linkedin.com/in/maichihr" rel="noopener">linkedin.com/in/maichihr</a></li>
+      </ul>
+      <p class="footer-note" data-lang="en">All figures and screenshots use synthetic data; no company data is shown.</p>
+      <p class="footer-note" data-lang="vi" lang="vi">Mọi số liệu và ảnh chụp đều dùng dữ liệu giả; không hiển thị dữ liệu nào của công ty.</p>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en" data-ui-lang="en"
+      data-title-en="Contract Autopilot: HR contract quality check — Phạm Thị Mai Chi"
+      data-title-vi="Contract Autopilot: kiểm tra chất lượng hợp đồng nhân sự — Phạm Thị Mai Chi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contract Autopilot: HR contract quality check — Phạm Thị Mai Chi</title>
+  <meta name="description" content="Case study: Contract Autopilot: HR contract quality check. Errors (wrong contract number, wrong probation pay rate, missing ID data) were only caught by reading each contract.">
+  <meta name="theme-color" content="#1F3A5F">
+  <link rel="stylesheet" href="../assets/style.css">
+  <script src="../assets/main.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">
+    <span data-lang="en">Skip to content</span><span data-lang="vi">Bỏ qua tới nội dung</span>
+  </a>
+
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="../index.html">Phạm Thị Mai Chi</a>
+      <div class="header-right">
+        <nav class="site-nav" aria-label="Main">
+          <ul>
+            <li><a href="../index.html#work" aria-current="page"><span data-lang="en">Work</span><span data-lang="vi">Dự án</span></a></li>
+            <li><a href="../about.html"><span data-lang="en">About</span><span data-lang="vi">Giới thiệu</span></a></li>
+            <li><a href="../assets/cv/PhamThiMaiChi_CV_EN.pdf" download
+                   data-cv-en="../assets/cv/PhamThiMaiChi_CV_EN.pdf"
+                   data-cv-vi="../assets/cv/PhamThiMaiChi_CV_VI.pdf">CV</a></li>
+          </ul>
+        </nav>
+        <div class="controls">
+          <div class="lang-switch" role="group" aria-label="Language / Ngôn ngữ">
+            <button type="button" data-set-lang="en" aria-pressed="true" lang="en">EN</button>
+            <button type="button" data-set-lang="vi" aria-pressed="false" lang="vi">VI</button>
+          </div>
+          <button type="button" class="icon-btn" data-theme-toggle aria-pressed="false"
+                  aria-label="Dark mode" data-i18n-attr="aria-label" data-en="Dark mode" data-vi="Chế độ tối">
+            <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+            <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <article class="page">
+      <div class="container">
+        <a class="back-link" href="../index.html#work"><span data-lang="en">← All work</span><span data-lang="vi" lang="vi">← Tất cả dự án</span></a>
+        <p class="kicker">CASE 02</p>
+        <h1><span data-lang="en">Contract Autopilot: HR contract quality check</span><span data-lang="vi" lang="vi">Contract Autopilot: kiểm tra chất lượng hợp đồng nhân sự</span></h1>
+        <ul class="tags" aria-label="Tags"><li>Python</li><li>Streamlit</li><li>Requirements</li><li>Testing</li></ul>
+
+        <dl class="summary">
+          <div><dt><span data-lang="en">Role</span><span data-lang="vi" lang="vi">Vai trò</span></dt><dd><span data-lang="en">Designer and builder of an internal MVP, demoed to the CEO</span><span data-lang="vi" lang="vi">Tự thiết kế và xây dựng MVP nội bộ, demo cho CEO</span></dd></div>
+          <div><dt><span data-lang="en">Timeline</span><span data-lang="vi" lang="vi">Thời gian</span></dt><dd><span data-lang="en">09/2026</span><span data-lang="vi" lang="vi">09/2026</span></dd></div>
+          <div><dt><span data-lang="en">Tools</span><span data-lang="vi" lang="vi">Công cụ</span></dt><dd><span data-lang="en">Python, Streamlit, pytest, Word templates</span><span data-lang="vi" lang="vi">Python, Streamlit, pytest, mẫu Word</span></dd></div>
+        </dl>
+
+        <div class="cs-body">
+      <section class="cs-section">
+        <h2><span data-lang="en">Context</span><span data-lang="vi" lang="vi">Bối cảnh</span></h2>
+        <div class="content">
+<p data-lang="en">Contracts and NDAs for new hires were typed by hand from Google Form answers into Word templates.</p>
+<p data-lang="vi" lang="vi">Hợp đồng và NDA cho nhân sự mới được gõ tay từ câu trả lời Google Form vào mẫu Word.</p>
+        </div>
+      </section>
+      <section class="cs-section">
+        <h2><span data-lang="en">My role</span><span data-lang="vi" lang="vi">Vai trò của tôi</span></h2>
+        <div class="content">
+<p data-lang="en">Designed and built it myself as an internal MVP to demo to the CEO (09/2026).</p>
+<p data-lang="vi" lang="vi">Tự thiết kế và xây dựng như một MVP nội bộ để demo cho CEO (09/2026).</p>
+        </div>
+      </section>
+      <section class="cs-section">
+        <h2><span data-lang="en">Problem</span><span data-lang="vi" lang="vi">Vấn đề</span></h2>
+        <div class="content">
+<p data-lang="en">Errors (wrong contract number, wrong probation pay rate, missing ID data) were only caught by reading each contract.</p>
+<p data-lang="vi" lang="vi">Lỗi (sai số hợp đồng, sai tỷ lệ lương thử việc, thiếu thông tin giấy tờ tùy thân) chỉ được phát hiện khi đọc lại từng hợp đồng.</p>
+        </div>
+      </section>
+      <section class="cs-section">
+        <h2><span data-lang="en">What I did</span><span data-lang="vi" lang="vi">Tôi đã làm gì</span></h2>
+        <div class="content">
+<ul class="bullets" data-lang="en">
+  <li>Documentation first: <code>requirements.md</code>, <code>workflow.md</code>, <code>business_rules.md</code>, <code>data_dictionary.md</code>, <code>test_cases.md</code> before any code.</li>
+  <li>Rules are deterministic Python. AI is only allowed to suggest spelling fixes the user confirms, and to compare a generated document with its source data. AI never calculates pay, dates or contract numbers.</li>
+  <li>Every record is sorted into <strong>READY</strong>, <strong>REVIEW</strong> or <strong>BLOCKED</strong>, with the reason shown.</li>
+  <li>Found and reported defects in the company's own Word templates (broken placeholders) instead of working around them.</li>
+</ul>
+<ul class="bullets" data-lang="vi" lang="vi">
+  <li>Viết tài liệu trước: <code>requirements.md</code>, <code>workflow.md</code>, <code>business_rules.md</code>, <code>data_dictionary.md</code>, <code>test_cases.md</code> trước khi viết dòng code nào.</li>
+  <li>Quy tắc được viết bằng Python tất định. AI chỉ được gợi ý sửa chính tả để người dùng xác nhận, và so sánh văn bản đã tạo với dữ liệu gốc. AI không bao giờ tính lương, ngày tháng hay số hợp đồng.</li>
+  <li>Mỗi hồ sơ được xếp vào <strong>READY</strong>, <strong>REVIEW</strong> hoặc <strong>BLOCKED</strong>, kèm lý do.</li>
+  <li>Phát hiện và báo lại lỗi trong chính các mẫu Word của công ty (placeholder bị hỏng) thay vì lách qua.</li>
+</ul>
+        </div>
+      </section>
+      <section class="cs-section">
+        <h2><span data-lang="en">How it works</span><span data-lang="vi" lang="vi">Cách vận hành</span></h2>
+        <div class="content">
+          <figure class="diagram">
+            <svg class="dg" viewBox="0 0 440 528" role="img" aria-label="Contract Autopilot flow: form export, validation against business rules, each record marked READY, REVIEW or BLOCKED with a reason; READY records generate a contract and NDA from template, get an AI cross-check against the source, and go into the register." data-i18n-attr="aria-label" data-en="Contract Autopilot flow: form export, validation against business rules, each record marked READY, REVIEW or BLOCKED with a reason; READY records generate a contract and NDA from template, get an AI cross-check against the source, and go into the register." data-vi="Luồng Contract Autopilot: dữ liệu từ form, kiểm tra theo quy tắc nghiệp vụ, mỗi hồ sơ được xếp READY, REVIEW hoặc BLOCKED kèm lý do; hồ sơ READY được tạo hợp đồng và NDA từ mẫu, AI đối chiếu với dữ liệu gốc, rồi ghi vào sổ đăng ký." xmlns="http://www.w3.org/2000/svg"><defs><marker id="dg2-ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="arrowhead"/></marker></defs><rect x="60" y="4" width="320" height="52" rx="8" class="box"/><g data-lang="en"><text x="220" y="35" text-anchor="middle" class="lbl">Form export</text></g><g data-lang="vi"><text x="220" y="35" text-anchor="middle" class="lbl">Dữ liệu xuất từ Google Form</text></g><line x1="220" y1="56" x2="220" y2="90" class="arrow" marker-end="url(#dg2-ah)"/><rect x="60" y="92" width="320" height="52" rx="8" class="box-key"/><g data-lang="en"><text x="220" y="123" text-anchor="middle" class="lbl">Validate against business rules</text></g><g data-lang="vi"><text x="220" y="123" text-anchor="middle" class="lbl">Kiểm tra theo quy tắc nghiệp vụ</text></g><line x1="220" y1="144" x2="72" y2="182" class="arrow" marker-end="url(#dg2-ah)"/><rect x="4" y="184" width="136" height="56" rx="8" class="box-fill"/><g data-lang="en"><text x="72" y="208" text-anchor="middle" class="lbl on-fill">READY</text><text x="72" y="226" text-anchor="middle" class="sub on-fill">continues</text></g><g data-lang="vi"><text x="72" y="208" text-anchor="middle" class="lbl on-fill">READY</text><text x="72" y="226" text-anchor="middle" class="sub on-fill">đi tiếp</text></g><line x1="220" y1="144" x2="220" y2="182" class="arrow" marker-end="url(#dg2-ah)"/><rect x="152" y="184" width="136" height="56" rx="8" class="box"/><g data-lang="en"><text x="220" y="208" text-anchor="middle" class="lbl">REVIEW</text><text x="220" y="226" text-anchor="middle" class="sub">reason shown</text></g><g data-lang="vi"><text x="220" y="208" text-anchor="middle" class="lbl">REVIEW</text><text x="220" y="226" text-anchor="middle" class="sub">kèm lý do</text></g><line x1="220" y1="144" x2="368" y2="182" class="arrow" marker-end="url(#dg2-ah)"/><rect x="300" y="184" width="136" height="56" rx="8" class="box-dash"/><g data-lang="en"><text x="368" y="208" text-anchor="middle" class="lbl">BLOCKED</text><text x="368" y="226" text-anchor="middle" class="sub">reason shown</text></g><g data-lang="vi"><text x="368" y="208" text-anchor="middle" class="lbl">BLOCKED</text><text x="368" y="226" text-anchor="middle" class="sub">kèm lý do</text></g><line x1="72" y1="240" x2="150" y2="286" class="arrow" marker-end="url(#dg2-ah)"/><rect x="60" y="288" width="320" height="52" rx="8" class="box"/><g data-lang="en"><text x="220" y="319" text-anchor="middle" class="lbl">Generate contract + NDA from template</text></g><g data-lang="vi"><text x="220" y="319" text-anchor="middle" class="lbl">Tạo hợp đồng + NDA từ mẫu</text></g><line x1="220" y1="340" x2="220" y2="374" class="arrow" marker-end="url(#dg2-ah)"/><rect x="60" y="376" width="320" height="52" rx="8" class="box"/><g data-lang="en"><text x="220" y="407" text-anchor="middle" class="lbl">AI cross-check vs source</text></g><g data-lang="vi"><text x="220" y="407" text-anchor="middle" class="lbl">AI đối chiếu với dữ liệu gốc</text></g><line x1="220" y1="428" x2="220" y2="462" class="arrow" marker-end="url(#dg2-ah)"/><rect x="30" y="464" width="380" height="60" rx="8" class="box"/><g data-lang="en"><text x="220" y="490" text-anchor="middle" class="lbl">Register</text><text x="220" y="508" text-anchor="middle" class="sub">contract no. · probation end · renewal date</text></g><g data-lang="vi"><text x="220" y="490" text-anchor="middle" class="lbl">Sổ đăng ký</text><text x="220" y="508" text-anchor="middle" class="sub">số HĐ · ngày hết thử việc · ngày gia hạn</text></g></svg>
+            <figcaption><span data-lang="en">Only READY records move on to document generation. AI checks the output against the source; it never produces a figure.</span><span data-lang="vi" lang="vi">Chỉ hồ sơ READY mới được tạo văn bản. AI đối chiếu kết quả với dữ liệu gốc, không bao giờ tự tạo ra con số.</span></figcaption>
+          </figure>
+        </div>
+              <div class="span-all figures-block">
+          <p class="figures-label"><span data-lang="en">Example output · synthetic data</span><span data-lang="vi" lang="vi">Ví dụ kết quả · dữ liệu giả</span></p>
+<figure class="data-figure" id="fig-data-dictionary">
+  <div class="data-figure-head"><span class="data-figure-title"><span data-lang="en">data_dictionary.md · excerpt</span><span data-lang="vi" lang="vi">data_dictionary.md · trích đoạn</span></span><span class="badge-synth"><span data-lang="en">Synthetic data</span><span data-lang="vi" lang="vi">Dữ liệu giả</span></span></div>
+  <div class="table-scroll" tabindex="0" role="region" aria-label="Table">
+    <table class="data-table">
+      <thead><tr><th scope="col"><span data-lang="en">Field</span><span data-lang="vi" lang="vi">Trường</span></th><th scope="col"><span data-lang="en">Type</span><span data-lang="vi" lang="vi">Kiểu</span></th><th scope="col"><span data-lang="en">Allowed</span><span data-lang="vi" lang="vi">Giá trị hợp lệ</span></th><th scope="col"><span data-lang="en">If missing</span><span data-lang="vi" lang="vi">Nếu thiếu</span></th><th scope="col"><span data-lang="en">If invalid</span><span data-lang="vi" lang="vi">Nếu sai</span></th><th scope="col"><span data-lang="en">Source</span><span data-lang="vi" lang="vi">Nguồn</span></th></tr></thead>
+      <tbody>
+        <tr><td><code>employee_code</code></td><td>text</td><td>NS-xxx</td><td><span class="pill pill-block">BLOCK</span></td><td><span class="pill pill-block">BLOCK</span></td><td>Form</td></tr>
+        <tr><td><code>full_name</code></td><td>text</td><td><span data-lang="en">Vietnamese name with diacritics</span><span data-lang="vi" lang="vi">Họ tên tiếng Việt có dấu</span></td><td><span class="pill pill-block">BLOCK</span></td><td><span class="pill pill-review">REVIEW</span> <span data-lang="en">(AI suggests spelling; user confirms)</span><span data-lang="vi" lang="vi">(AI gợi ý chính tả; người dùng xác nhận)</span></td><td>Form</td></tr>
+        <tr><td><code>start_date</code></td><td>date</td><td>dd/mm/yyyy</td><td><span class="pill pill-block">BLOCK</span></td><td><span class="pill pill-block">BLOCK</span></td><td>Form</td></tr>
+        <tr class="row-key"><td><code>probation_income_rate</code></td><td>percent</td><td>85 / 90 / 100%</td><td><span class="pill pill-block">BLOCK</span></td><td><span class="pill pill-block">BLOCK</span></td><td>Form</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <figcaption><span data-lang="en">Every field has an allowed range and a fixed outcome when it is missing or wrong. A missing probation pay rate blocks the contract instead of being filled in.</span><span data-lang="vi" lang="vi">Mỗi trường có miền giá trị hợp lệ và kết quả cố định khi thiếu hoặc sai. Thiếu tỷ lệ lương thử việc thì hợp đồng bị chặn, không tự điền vào.</span></figcaption>
+</figure>
+        </div>
+      </section>
+      <section class="cs-section">
+        <h2><span data-lang="en">Result</span><span data-lang="vi" lang="vi">Kết quả</span></h2>
+        <div class="content">
+<p data-lang="en">185 automated tests and 13 answer-key cases pass; on the sample set the tool marked 3 READY, 2 REVIEW, 8 BLOCKED, each with a stated reason.</p>
+<p data-lang="vi" lang="vi">185 kiểm thử tự động và 13 ca có đáp án đều đạt; trên bộ mẫu, công cụ xếp 3 READY, 2 REVIEW, 8 BLOCKED, mỗi hồ sơ đều có lý do.</p>
+        </div>
+      </section>
+      <section class="cs-section learned">
+        <h2><span data-lang="en">What I learned</span><span data-lang="vi" lang="vi">Bài học</span></h2>
+        <div class="content">
+<p data-lang="en">Writing the data dictionary forced every unclear rule into a question for HR before it became a bug.</p>
+<p data-lang="vi" lang="vi">Viết từ điển dữ liệu buộc mọi quy tắc chưa rõ trở thành một câu hỏi cho HR trước khi nó thành lỗi.</p>
+        </div>
+      </section>
+      <section class="cs-section">
+        <h2><span data-lang="en">Tools</span><span data-lang="vi" lang="vi">Công cụ</span></h2>
+        <div class="content">
+<p data-lang="en">Python, Streamlit, pandas, python-docx, pytest, Word templates, Claude Code.</p>
+<p data-lang="vi" lang="vi">Python, Streamlit, pandas, python-docx, pytest, mẫu Word, Claude Code.</p>
+        </div>
+      </section>
+        </div>
+
+        <nav class="case-nav" aria-label="Case studies">
+          <a class="prev" href="payroll-attendance.html"><span class="k"><span data-lang="en">← Previous</span><span data-lang="vi" lang="vi">← Trước</span></span><span class="t"><span data-lang="en">Monthly payroll &amp; attendance across workforce groups</span><span data-lang="vi" lang="vi">Chấm công và tính lương hằng tháng cho nhiều nhóm nhân sự</span></span></a>
+          <a class="next" href="probation-agent.html"><span class="k"><span data-lang="en">Next →</span><span data-lang="vi" lang="vi">Tiếp →</span></span><span class="t"><span data-lang="en">Probation-tracking agent (AI Builder Camp, 12/2026)</span><span data-lang="vi" lang="vi">Agent theo dõi thử việc (AI Builder Camp, 12/2026)</span></span></a>
+        </nav>
+      </div>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <ul class="footer-links">
+        <li><a href="mailto:pmchi1408@gmail.com">pmchi1408@gmail.com</a></li>
+        <li><a href="https://www.linkedin.com/in/maichihr" rel="noopener">linkedin.com/in/maichihr</a></li>
+      </ul>
+      <p class="footer-note" data-lang="en">All figures and screenshots use synthetic data; no company data is shown.</p>
+      <p class="footer-note" data-lang="vi" lang="vi">Mọi số liệu và ảnh chụp đều dùng dữ liệu giả; không hiển thị dữ liệu nào của công ty.</p>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,9 @@
+code,state,deadline,days_left,flag,proposed_action_en,proposed_action_vi,group
+NS-D01,Waiting for manager,16/12/2026,1,,Remind manager (message preview),Nhắc quản lý (xem trước tin nhắn),due
+NS-D02,Waiting for CEO,14/12/2026,-1,Overdue,Remind CEO; HR approves first,Nhắc CEO; HR duyệt trước,overdue
+NS-D03,Waiting to send form,17/12/2026,2,,Send self-review form,Gửi phiếu tự đánh giá,due
+NS-D04,Waiting for employee,20/12/2026,5,Missing documents,HR to collect documents,HR thu thập giấy tờ,data
+NS-D05,Data error,,,Source mismatch,Start date differs between sheet and card: HR checks; no message sent,Ngày bắt đầu lệch giữa sheet và thẻ: HR kiểm tra; không gửi tin,data
+NS-D06,Data error,,,Missing from sheet,Card exists on the board but not in the sheet: HR adds the row,Thẻ có trên board nhưng thiếu trên sheet: HR bổ sung dòng,data
+NS-D07,Completed,,,,Result reported to HR only; no message to the employee,Kết quả chỉ báo cho HR; không nhắn cho nhân viên,done
+NS-D08,Not due,02/2027,,,No action,Không cần làm gì,ontrack

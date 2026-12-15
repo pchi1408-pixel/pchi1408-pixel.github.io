@@ -1,0 +1,5 @@
+field,type,allowed,if_missing,if_invalid,source
+employee_code,text,NS-xxx,BLOCK,BLOCK,Form
+full_name,text,Vietnamese name with diacritics,BLOCK,REVIEW (AI suggests spelling; user confirms),Form
+start_date,date,dd/mm/yyyy,BLOCK,BLOCK,Form
+probation_income_rate,percent,85 / 90 / 100%,BLOCK,BLOCK,Form

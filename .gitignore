@@ -1,0 +1,36 @@
+# Secrets — never commit
+.env
+.env.*
+*.key
+*.pem
+credentials*.json
+token*.json
+secrets/
+
+# Real company data — never commit
+*.xlsx
+*.xls
+*.docx
+data_real/
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Local tooling
+.claude/
+node_modules/
+
+# Working brief (internal notes) — never publish
+PORTFOLIO_BRIEF.md
+CLAUDE.md
