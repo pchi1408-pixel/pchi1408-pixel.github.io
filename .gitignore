@@ -34,3 +34,9 @@ node_modules/
 # Working brief (internal notes) — never publish
 PORTFOLIO_BRIEF.md
 CLAUDE.md
+
+# Raw photos dropped in the root (originals, may carry metadata)
+/*.jpg
+/*.jpeg
+/*.png
+/*.heic

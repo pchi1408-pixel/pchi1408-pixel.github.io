@@ -394,3 +394,91 @@ code {
 .ev-text { display: flex; flex-direction: column; gap: 3px; min-width: 0; }
 .ev-title { font-weight: 600; line-height: 1.35; }
 .ev-meta { font-size: 0.86rem; color: var(--muted); line-height: 1.4; }
+
+/* ==========================================================
+   Payroll dashboard (Case 01, synthetic data)
+   Categorical slots validated with the dataviz palette checker
+   (light on #ffffff, dark on #121417). Light slots 2–4 sit under
+   3:1, so the legend, labels and table view carry the numbers.
+   ========================================================== */
+.pd {
+  position: relative;
+  --pd-c1: #257de0; --pd-c2: #f47230; --pd-c3: #00b894; --pd-c4: #f2a600;
+  --pd-grid: #e7e7e7; --pd-axis: #c2c2c2;
+}
+@media (prefers-color-scheme: dark) {
+  :root:where(:not([data-theme="light"])) .pd {
+    --pd-c1: #338ced; --pd-c2: #e76624; --pd-c3: #00a888; --pd-c4: #d28e05;
+    --pd-grid: #2c3036; --pd-axis: #4a5059;
+  }
+}
+:root[data-theme="dark"] .pd {
+  --pd-c1: #338ced; --pd-c2: #e76624; --pd-c3: #00a888; --pd-c4: #d28e05;
+  --pd-grid: #2c3036; --pd-axis: #4a5059;
+}
+.pd-body { padding: 16px 14px 14px; }
+
+.pd-kpis { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
+.pd-kpi { display: flex; flex-direction: column; gap: 2px; padding: 12px 14px; border: 1px solid var(--line); border-radius: 6px; background: var(--surface); min-width: 0; }
+.pd-kpi-label { font-size: 0.8rem; color: var(--muted); line-height: 1.35; }
+.pd-kpi-value { font-size: 1.7rem; font-weight: 650; line-height: 1.2; letter-spacing: -0.01em; }
+.pd-unit { font-size: 0.85rem; font-weight: 500; color: var(--muted); margin-left: 4px; letter-spacing: 0; }
+.pd-kpi-delta { font-size: 0.8rem; color: var(--muted); line-height: 1.35; }
+@media (max-width: 760px) { .pd-kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; } }
+
+.pd-charts { display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); gap: 20px 28px; margin-top: 20px; }
+@media (max-width: 760px) { .pd-charts { grid-template-columns: minmax(0, 1fr); } }
+.pd-chart { min-width: 0; }
+.cs-section .pd-chart-title { margin: 0 0 6px; font-size: 0.86rem; font-weight: 600; }
+.pd-legend { list-style: none; margin: 0 0 4px; padding: 0; display: flex; flex-wrap: wrap; gap: 4px 14px; font-size: 0.8rem; color: var(--muted); }
+.pd-legend li { display: inline-flex; align-items: center; gap: 6px; }
+.pd-key { width: 10px; height: 10px; border-radius: 2px; flex: none; }
+.pd-k1 { background: var(--pd-c1); } .pd-k2 { background: var(--pd-c2); }
+.pd-k3 { background: var(--pd-c3); } .pd-k4 { background: var(--pd-c4); }
+
+.pd-svg { display: block; width: 100%; height: auto; overflow: visible; }
+.pd-svg text { font-family: var(--font); }
+.pd-s1 { fill: var(--pd-c1); } .pd-s2 { fill: var(--pd-c2); }
+.pd-s3 { fill: var(--pd-c3); } .pd-s4 { fill: var(--pd-c4); }
+.pd-bar { fill: var(--accent); }
+.pd-grid { stroke: var(--pd-grid); stroke-width: 1; }
+.pd-base { stroke: var(--pd-axis); stroke-width: 1; }
+.pd-ref { stroke: var(--muted); stroke-width: 1.5; stroke-dasharray: 6 4; }
+.pd-tick { font-size: 12px; fill: var(--muted); font-variant-numeric: tabular-nums; }
+.pd-val { font-size: 13px; font-weight: 600; fill: var(--text); font-variant-numeric: tabular-nums; }
+.pd-cat { font-size: 13px; fill: var(--text); }
+.pd-hit { fill: transparent; cursor: default; }
+.pd-hit.is-hover { fill: var(--text); fill-opacity: 0.05; }
+
+.pd-tip {
+  position: absolute; z-index: 5; pointer-events: none; opacity: 0; transition: opacity 0.1s;
+  max-width: 260px; padding: 8px 10px; border: 1px solid var(--line); border-radius: 6px;
+  background: var(--bg); color: var(--text); box-shadow: 0 4px 14px rgba(0, 0, 0, 0.12);
+  font-size: 0.8rem; line-height: 1.45; white-space: pre-line; font-variant-numeric: tabular-nums;
+}
+.pd-tip.is-on { opacity: 1; }
+@media (prefers-reduced-motion: reduce) { .pd-tip { transition: none; } }
+
+.pd-details { margin-top: 16px; border-top: 1px solid var(--line); padding-top: 10px; }
+.pd-details summary { cursor: pointer; font-size: 0.86rem; font-weight: 600; color: var(--accent); }
+.pd-details .table-scroll { margin-top: 8px; }
+
+.pd-below { font-size: 0.8rem; color: var(--muted); white-space: nowrap; }
+/* Space between the stacked figures that follow the dashboard */
+.cs-section .figures-block .pd,
+.cs-section .figures-block .pd ~ .data-figure { margin-top: 28px; }
+.pd-chart .pd-svg { max-width: 560px; }
+.pd-chart + .pd-chart .pd-svg { max-width: 400px; }
+@media (max-width: 600px) {
+  .pd-chart:first-child .pd-tick { font-size: 15px; }
+  .pd-chart:first-child .pd-val { font-size: 15px; }
+}
+
+/* ---------- Office & events photos (About) ---------- */
+.photo-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin-top: 24px; }
+.photo-grid figure { margin: 0; }
+.photo-grid img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 10px; border: 1px solid var(--line); }
+.photo-grid figcaption { margin-top: 6px; font-size: 0.86rem; color: var(--muted); line-height: 1.4; }
+.photo-grid .wide { grid-column: 1 / -1; }
+.photo-grid .wide img { aspect-ratio: 16 / 9; }
+@media (max-width: 560px) { .photo-grid { grid-template-columns: 1fr; } }
