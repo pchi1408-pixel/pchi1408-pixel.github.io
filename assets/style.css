@@ -482,3 +482,11 @@ code {
 .photo-grid .wide { grid-column: 1 / -1; }
 .photo-grid .wide img { aspect-ratio: 16 / 9; }
 @media (max-width: 560px) { .photo-grid { grid-template-columns: 1fr; } }
+
+/* ---------- Hero portrait ---------- */
+.hero-grid { display: grid; grid-template-columns: minmax(0, 1fr) 240px; gap: 48px; align-items: start; }
+.hero-photo { display: block; width: 100%; height: auto; aspect-ratio: 3 / 4; object-fit: cover; border-radius: 14px; border: 1px solid var(--line); margin-top: 28px; }
+@media (max-width: 720px) {
+  .hero-grid { grid-template-columns: 1fr; gap: 24px; }
+  .hero-photo { order: -1; width: 140px; margin-top: 0; }
+}
